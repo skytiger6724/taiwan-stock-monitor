@@ -1,0 +1,34 @@
+# Taiwan Stock Monitor - Dependencies
+# Data Sources
+yfinance>=0.2.18
+twstock>=4.1.0
+finlab>=1.1.0
+requests>=2.31.0
+
+# AI/LLM
+openai>=1.12.0
+anthropic>=0.21.0
+
+# Technical Analysis
+ta>=0.10.2
+pandas>=2.0.3
+numpy>=1.24.3
+
+# Database
+peewee>=3.17.0
+
+# Notifications
+telegram-send>=0.25.0
+python-telegram-bot>=20.0
+
+# Web/UI
+streamlit>=1.28.0
+plotly>=5.15.0
+
+# Utilities
+python-dotenv>=1.0.0
+schedule>=1.2.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+jieba>=0.42.1
+pytz
